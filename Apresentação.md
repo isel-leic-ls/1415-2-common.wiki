@@ -12,24 +12,28 @@
 
 ## Avaliação
 
-A avaliação desta unidade curricular é baseada na:
+A avaliação desta unidade curricular é constituída:
 
 * Avaliação do projecto realizado durante o semestre.
+ * Realizada após o fim das aulas.
  * 100% da nota final.
 
 * Realização de discussões no final de cada etapa.
  * Discussões em grupo, de âmbito global, realizadas durante o período de aulas.
  * Se na discussão em grupo existirem elementos com classificação negativa, origina uma prova oral que decide sobre o prosseguimento na unidade curricular.
 
+* Avaliação individual intercalar.
+ * A obtenção de classificação negativa resulta na realização de uma prova oral que decide sobre o prosseguimento na unidade curricular.
+
 A avaliação do projecto inclui os seguintes aspectos:
 
 * Conjunto de requisitos correctamente implementados.
 * Participação individual dos elementos do grupo.
-* Legibilidade, organização e extensibilidade.
+* Legibilidade, organização e extensibilidade do código e documentação produzidos.
 * Conjunto de testes.
 * Documentação.
 
-Existem uma prova individual, realizadas entre etapas, com o objectivo de avaliar a participação individual de cada elemento do grupo. Esta prova é realizada no horário da aula.
+Existe uma prova individual, realizadas entre etapas, com o objectivo de avaliar a participação individual de cada elemento do grupo. Esta prova é realizada no horário da aula.
 
 ## Recursos, metodologias e tecnologias de suporte
 
@@ -38,4 +42,4 @@ Um dos objectivos desta unidade curricular é dotar os discentes com experiênci
 * Sistemas de controlo de versões - [Git](http://www.git-scm.com) e [GitHub](https://github.com)
 * Sistemas para a gestão de "issues" e documentação de projecto -  [GitHub Issues](https://github.com/blog/831-issues-2-0-the-next-generation) e [GitHub Wiki](https://github.com/blog/699-making-github-more-open-git-backed-wikis)
 * Plataformas para a realização de testes -  [JUnit](http://www.junit.org/)
-* Ferramentas de automatização de tarefas no desenvolvimento de software - [Apache Ant](AmbienteDeTrabalho#ApacheAnt)
+* Ferramentas de automatização de tarefas no desenvolvimento de software - [Gradle]
