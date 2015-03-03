@@ -5,12 +5,12 @@
 1. Requisitos
 1. Localizações
 1. Git
-1. Apache Ant
-1. Eclipse
+1. Gradle
+1. IntelliJ
 1. Organização de pastas e ficheiros
  1. Pasta raiz
  1. Pasta "src/"
- 1. Pasta "target/"
+ 1. Pasta "build/"
  1. Pasta "vendor/"
 
 ## Requisitos
