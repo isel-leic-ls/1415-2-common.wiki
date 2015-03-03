@@ -62,6 +62,8 @@ Os comandos fundamentais do Git são:
 * `commit` - actualização do repositório local com a informação que está no índice.
 * `push` - actualiza um repositório remoto com o estado do repositório local
 
+Aconselha-se a leitura do livro [Pro Git](http://git-scm.com/book/en/v2), nomeadamente os dois primeiros capítulos.
+
 ## Gradle
 
 O [Gradle](https://gradle.org/) é uma ferramenta para a automatização dos processos associados à construção de software, tais como: compilação, execução de testes, criação de arquivos ".jar" e a geração de documentação a partir dos ficheiros fonte. Esta ferramenta é constituída por uma biblioteca Java e um script a para execução na linha de comando ("gradlew.bat").
