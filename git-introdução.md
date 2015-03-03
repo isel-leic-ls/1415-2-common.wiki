@@ -11,7 +11,7 @@
 * Os repositórios podem ser _locais_ ou _remotos_.
 
 * A manipulação dos repositório realiza-se através da aplicação consola `git`. 
-  * Existe um [instalador](http://code.google.com/p/msysgit/downloads/list?can=3) desta aplicação específico para para o _Windows_.
+  * Existe um [instalador](http://msysgit.github.io/) desta aplicação específico para para o _Windows_.
   * O primeiro parâmetro da aplicação `git` é designado por _comando_. A lista de comandos é apresentada através do comando `help`.
 
 ```
