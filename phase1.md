@@ -99,3 +99,7 @@ For phase 1, the management application must support the following commands.
 The following non-functional requirements will be highly valued. 
 * Readability.
 * Testability, including on machines not belonging to the development team.
+
+## Delivery date ##
+
+The project must be delivery until April 11 (end of week 5), via the creation of a `0.1.0` tag on the GitHub repository.
