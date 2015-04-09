@@ -72,6 +72,6 @@ The developed application must support the following additional commands.
 
 * `PUT /teachers/{num}` - updates an existent student, given _all_ required parameters.
 
-* `OPTIONS /` - show all available commands.
+* `OPTIONS /` - shows all available commands.
 
 * `EXIT` - ends the console application.
