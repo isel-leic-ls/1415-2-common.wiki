@@ -70,7 +70,7 @@ The developed application must support the following additional commands.
 
 * `PUT /teachers/{num}` - updates an existent teacher, given _all_ required parameters.
 
-* `PUT /teachers/{num}` - updates an existent student, given _all_ required parameters.
+* `PUT /students/{num}` - updates an existent student, given _all_ required parameters.
 
 * `OPTIONS /` - shows all available commands.
 
