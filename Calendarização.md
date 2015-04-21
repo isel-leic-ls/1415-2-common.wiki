@@ -28,9 +28,10 @@
 * S08 - 27/Abr a 01/Mai
  * etapa 2
 * S09 - 04/Mai a 09/Mai
- * avaliação
+ * apresentação da fase 2, realizada pelos grupos
+ * apresentação de temas adicionais (protocolo HTTP, exemplos de código)
 * S10 - 11/Mai a 16/Mai
- * apresentação de tema adicional
+ * avaliações
  * etapa 3
 * S11 - 18/Mai a 23/Mai
  * etapa 3
