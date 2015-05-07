@@ -24,8 +24,12 @@ For instance, the HTML document returned on a successful `GET` to `/students` mu
 * The responses must also contain the links required to ensure the navigability between all the resources, as defined in the following graph.
 For instance, the document returned on a successful `GET` to `/teachers/{num}` must contain a link to `/teachers`.
 
-* The server must also accept requests to the `/` path. The result should be a document containing links to `
+* The server must also accept `GET` requests to the `/` path. The result should be a document containing links to
+  * `/users`
+  * `/teachers`
+  * `/students`
+  * `/courses`
 
-O servidor deve também aceitar pedidos GET para o caminho /. O resultado deve ser um documento HTML com ligações para os caminhos `/promotions` e `/users`.
+![Link graph](Graph.png)
+(Click [here](Graph.png) for a bigger picture)
 
-Todos os documentos HTML devem conter uma ligação para o caminho /. Estas ligações não são apresentadas no grafo em anexo para não prejudicar a sua legibilidade.
