@@ -33,3 +33,7 @@ For instance, the document returned on a successful `GET` to `/teachers/{num}` m
 ![Link graph](Graph.png)
 (Click [here](Graph.png) for a bigger picture)
 
+## Delivery
+
+This project phase must be delivery until May 30 (end of week 12), via the creation of a 0.3.0 tag on the GitHub repository.
+
