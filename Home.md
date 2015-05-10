@@ -1,4 +1,4 @@
-[Turnos para a avaliação](turnos-para-a-avaliação]
+[Turnos para a avaliação](turnos-para-a-avaliação)
 
 [Apresentação](Apresentação)
 
