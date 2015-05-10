@@ -6,7 +6,6 @@ Turnos para as avaliações a realizar na semana de 11 a 16 de Maio.
 
 ### Aula de 12 de Maio, 9:30-11:00 ###
 
-* Grupo 1
 * Grupo 2
 * Grupo 3
 * Grupo 4
@@ -20,6 +19,7 @@ Turnos para as avaliações a realizar na semana de 11 a 16 de Maio.
 
 ### Aula de 15 de Maio, 9:30-11:00 ###
 
+* Grupo 1
 * Grupo 9
 * Grupo 10
 * Grupo 11
