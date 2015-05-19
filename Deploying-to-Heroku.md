@@ -7,6 +7,17 @@
   * On the "Introduction" step, there is no need to install Maven 3. We will be using a Gradle based build process instead.
   * On the "Prepare the app" step, use the [https://github.com/isel-leic-ls/1415-2-common](https://github.com/isel-leic-ls/1415-2-common.git) repository, instead of the [https://github.com/heroku/java-getting-started](https://github.com/heroku/java-getting-started).
 
-  * On the "Deploy the app" step, the output of the `git push heroku master` command will be different, since we are using an alternative build process based on Gradle instead of on Maven.
+  * On the "Deploy the app" step, 
+    * Define an explicit name when creating the application on Heroku - e.g. `heroku create 1415-2-LI41D-G00`
+    * The output of the `git push heroku master` command will be different, since we are using an alternative build process based on Gradle instead of on Maven.
 
  * On the "Define a Procfile" step, use the one already defined on the repository.
+
+## Notes
+
+* The used build process is based on Gradle and not on Maven.
+
+* The Gradle build file uses the `application` plugin to create an _installation_.
+
+* The `Procfile` is using a shell script created by application installation.
+
