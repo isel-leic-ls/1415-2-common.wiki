@@ -1,6 +1,6 @@
-# Deploying to Heroku, a Plataform-as-a-Service (PaaS) provider:
+# Deploying to Heroku:
 
-1. Create an [Heroku](https://www.heroku.com) free account
+1. Create an [Heroku](https://www.heroku.com) free account. Heroku is an example of a Platform-as-a-Service (PaaS) provider.
 
 1. Follow the [Getting Started with Java on Heroku](https://devcenter.heroku.com/articles/getting-started-with-java#introduction) instructions, with the following differences:
 
