@@ -1,4 +1,4 @@
-# Deploying to Heroku
+# Deploying to Heroku, a Plataform-as-a-Service (PaaS) provider:
 
 1. Create an [Heroku](https://www.heroku.com) free account
 
@@ -13,6 +13,15 @@
 
  * On the "Define a Procfile" step, use the one already defined on the repository.
 
+1. Follow the [Using a hosted SQL Server](https://github.com/isel-leic-ls/1415-2-common/wiki/Using-a-hosted-SQL-Server) instructions, to setup an SQL Server in AppHarbor (another example of a PaaS provider). When you can successfully establish a connection to the SQL Server instance, using SQL Management Studio, return to the Heroku setup.
+
+1. Change source file [FirstHttpServer.java](https://github.com/isel-leic-ls/1415-2-common/blob/master/src/main/java/pt/isel/ls/apps/http/FirstHttpServer.java) to use [StudentsServlet](https://github.com/isel-leic-ls/1415-2-common/blob/master/src/main/java/pt/isel/ls/apps/http/StudentsServlet.java).
+
+1. `StudentServlet` uses three environment variable. Configure them at the provider, using the `heroku config:set` command. Use the values of `Hostname`, `Username` and `Password`, of the SQL Server instance, to set `dbserver`, `dbuser` and `dbpassword`, respectively.
+
+1. Commit your local changes and push to the `heroku` remote. Test the new application.
+
+
 ## Notes
 
 * The used build process is based on Gradle and not on Maven.
@@ -20,4 +29,3 @@
 * The Gradle build file uses the `application` plugin to create an _installation_.
 
 * The `Procfile` is using a shell script created by application installation.
-
