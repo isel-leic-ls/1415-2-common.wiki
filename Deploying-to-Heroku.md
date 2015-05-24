@@ -17,7 +17,7 @@
 
 1. Change source file [FirstHttpServer.java](https://github.com/isel-leic-ls/1415-2-common/blob/master/src/main/java/pt/isel/ls/apps/http/FirstHttpServer.java) to use [StudentsServlet](https://github.com/isel-leic-ls/1415-2-common/blob/master/src/main/java/pt/isel/ls/apps/http/StudentsServlet.java).
 
-1. `StudentServlet` uses three environment variable. Configure them at the provider, using the `heroku config:set` command. Use the values of `Hostname`, `Username` and `Password`, of the SQL Server instance, to set `dbserver`, `dbuser` and `dbpassword`, respectively.
+1. `StudentServlet` uses three environment variable. Configure them at the provider, using the `heroku config:set` command. Use the values of `Hostname`, `Username` and `Password`, of the SQL Server instance, to define variables named `dbserver`, `dbuser` and `dbpassword`.
 
 1. Commit your local changes and push to the `heroku` remote. Test the new application.
 
