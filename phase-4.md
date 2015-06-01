@@ -1,0 +1,35 @@
+# Phase 4
+
+## Introduction
+
+This document describes the requirements for the fourth and final phase of the Software Laboratory project.
+
+## Requirements
+
+### Logging
+
+Add logging of any relevant event information into the developed application.
+Use the [Simple Logging Facade for Java (SLF4J)](http://www.slf4j.org/manual.html), configured with the binding for the [Simple](http://www.slf4j.org/apidocs/org/slf4j/impl/SimpleLogger.html) implementation.
+
+### Resource creation via the HTTP interface
+
+The main goal for this requirement is to add support for the commands with `POST` method in the HTTP interface.
+For that, the representations for the following resources should be augmented with HTML forms:
+
+* `/students`
+* `/teachers`
+* `/courses`
+* `/courses/{acr}`
+* `/courses/{acr}/classes/{sem}/{num}/teachers`
+* `/courses/{acr}/classes/{sem}/{num}/groups`
+* `/courses/{acr}/classes/{sem}/{num}/students`
+* `/courses/{acr}/classes/{sem}/{num}/groups/{gno}/students`
+
+Each one of these forms must, when submitted, send a POST request to the associated resource. 
+For instance:
+* The representation returned on a `GET /students` request should contain a form with the fields `name`, `number` and `email`.
+* This form, when submitted, must send a `POST` request to `/students` containing these three fields in the body.
+* If the `POST` request is successful, i.e. a new student was created, its response should be a `303 See Other` with the Location header pointing to the created resource (e.g. `/students/123`).
+  
+
+
