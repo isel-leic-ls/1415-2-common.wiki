@@ -30,6 +30,14 @@ For instance:
 * The representation returned on a `GET /students` request should contain a form with the fields `name`, `number` and `email`.
 * This form, when submitted, must send a `POST` request to `/students` containing these three fields in the body.
 * If the `POST` request is successful, i.e. a new student was created, its response should be a `303 See Other` with the Location header pointing to the created resource (e.g. `/students/123`).
+
+### Hosting on Heroku
+
+Host the application on the [Heroku](https://www.heroku.com/) and [AppHarbor](https://appharbor.com/) PaaS (Platform as a Service) providers, following the guidelines described in the [Deploying to Heroku](Deploying-to-Heroku) page and the [Using a hosted SQL Server](Using-a-hosted-SQL-Server) page.
+
+### Delivery
+
+The completed project must be delivery until June 30 (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
   
 
 
