@@ -19,7 +19,7 @@ For that, the representations for the following resources should be augmented wi
 * `/students`
 * `/teachers`
 * `/courses`
-* `/courses/{acr}`
+* `/courses/{acr}/classes`
 * `/courses/{acr}/classes/{sem}/{num}/teachers`
 * `/courses/{acr}/classes/{sem}/{num}/groups`
 * `/courses/{acr}/classes/{sem}/{num}/students`
