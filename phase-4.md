@@ -37,7 +37,7 @@ Host the application on the [Heroku](https://www.heroku.com/) and [AppHarbor](ht
 
 ### Delivery
 
-The completed project must be delivery until June 30 (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
+The completed project must be delivery until June 20 (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
   
 
 
