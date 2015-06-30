@@ -12,7 +12,7 @@
 ## 3ª-feira, 14 de Julho ##
 
 * 8:00-9:30 - disponível, colocar número de grupo
-* 9:30-11:00 - disponível, colocar número de grupo 
+* 9:30-11:00 - G04 
 * 11:00-12:30 - disponível, colocar número de grupo
 
 ## 3ª-feira, 21 de Julho ##
