@@ -3,7 +3,7 @@
 ## 3ª-feira, 7 de Julho ##
 
 * 8:00-9:30 - disponível, colocar número de grupo
-* 9:30-11:00 - disponível, colocar número de grupo
+* 9:30-11:00 - G10
 * 11:00-12:30 - disponível, colocar número de grupo
 * 14:00-15:30 - disponível, colocar número de grupo
 * 15:30-17:00 - G09
