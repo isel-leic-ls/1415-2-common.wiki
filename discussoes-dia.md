@@ -17,7 +17,7 @@
 
 ## 3ª-feira, 21 de Julho ##
 
-* 8:00-9:30 - disponível, colocar número de grupo
+* 8:00-9:30 - G07
 * 9:30-11:00 - disponível, G05 
 * 11:00-12:30 - disponível, G01
 
