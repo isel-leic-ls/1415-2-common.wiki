@@ -8,6 +8,10 @@
 
 [Apontamentos sobre o Git](apontamentos-sobre-o-git)
 
+[Calendário de discussões, turma diurna](discussoes-dia)
+
+[Calendário de discussões, turma nocturna](discussoes-noite)
+
 # Enunciados #
 
 [Phase 0](phase0)
