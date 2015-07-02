@@ -7,7 +7,7 @@
 * 11:00-12:30 - G02
 * 14:00-15:30 - G12
 * 15:30-17:00 - G09
-* 17:00-18:30 - disponível, colocar número de grupo
+* 17:00-18:30 - disponível, G08
 
 ## 3ª-feira, 14 de Julho ##
 
