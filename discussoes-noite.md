@@ -12,3 +12,7 @@
 * 20:00-21:30 - disponível, colocar número de grupo
 * 21:30-23:00 - G1
 
+## 3ª-feira, 21 de Julho ##
+
+* 20:00-21:30 - G5
+
