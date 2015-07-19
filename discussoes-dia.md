@@ -20,5 +20,12 @@
 * 8:00-9:30 - G07
 * 9:30-11:00 - G05 
 * 11:00-12:30 - G01
+* 15:30-17:00 - disponível, colocar número de grupo
+* 17:00-18:30 - disponível, colocar número de grupo
+
+## 5ª-feira, 23 de Julho ##
+
+* 17:30-19:00 - disponível, colocar número de grupo
+* 19:00-20:30 - disponível, colocar número de grupo
 
 
