@@ -25,7 +25,7 @@
 
 ## 5ª-feira, 23 de Julho ##
 
-* 17:30-19:00 - disponível, colocar número de grupo
+* 17:30-19:00 - G11
 * 19:00-20:30 - disponível, colocar número de grupo
 
 
